@@ -1,0 +1,5 @@
+College Management System
+Student Name: Lakshya Jaiswal
+USN: 1DT24CG021
+Department: CSD
+Semester: 5
