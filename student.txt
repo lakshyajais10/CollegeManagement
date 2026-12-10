@@ -6,3 +6,4 @@ Semester: 5Attendance: 85%
 Result: PASS
 Feature: Attendance Management
 Feature: Student Performance Tracking
+Jenkins automatic CI trigger test
