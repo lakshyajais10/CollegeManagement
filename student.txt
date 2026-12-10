@@ -2,4 +2,5 @@ College Management System
 Student Name: Lakshya Jaiswal
 USN: 1DT24CG021
 Department: CSD
-Semester: 5
+Semester: 5Attendance: 85%
+Result: PASS
